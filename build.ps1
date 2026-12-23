@@ -7,13 +7,13 @@ param(
 
 $ErrorActionPreference = "Stop"
 
-$SdkDir = if ($env:ANDROID_HOME -and (Test-Path "$env:ANDROID_HOME\platforms\android-35\android.jar")) {
+$SdkDir = if ($env:ANDROID_HOME -and (Test-Path "$env:ANDROID_HOME\platforms\android-36\android.jar")) {
     $env:ANDROID_HOME
 } else {
     "D:\Flutter"
 }
 
-$AndroidJar = "$SdkDir\platforms\android-35\android.jar"
+$AndroidJar = "$SdkDir\platforms\android-36\android.jar"
 $BuildTools = "$SdkDir\build-tools\35.0.0"
 $Aapt2 = "$BuildTools\aapt2.exe"
 $D8 = "$BuildTools\d8.bat"
@@ -43,7 +43,7 @@ Write-Host "[2/8] Linking resources and manifest (APK + proto AAB)..."
     -I $AndroidJar `
     --java $GenDir `
     --min-sdk-version 33 `
-    --target-sdk-version 35 `
+    --target-sdk-version 36 `
     -o "$BuildDir\app-unaligned.apk" `
     "$BuildDir\res.zip"
 if ($LASTEXITCODE -ne 0) { throw "aapt2 link (apk) failed" }
@@ -53,7 +53,7 @@ if ($LASTEXITCODE -ne 0) { throw "aapt2 link (apk) failed" }
     --manifest "$Root\app\src\main\AndroidManifest.xml" `
     -I $AndroidJar `
     --min-sdk-version 33 `
-    --target-sdk-version 35 `
+    --target-sdk-version 36 `
     -o "$BuildDir\base-proto.apk" `
     "$BuildDir\res.zip"
 if ($LASTEXITCODE -ne 0) { throw "aapt2 link (proto) failed" }
