@@ -1,0 +1,20 @@
+# Build outputs (upload .apk / .aab to GitHub Releases instead)
+build/
+*.apk
+*.aab
+
+# Signing keystores (NEVER commit release.keystore!)
+*.keystore
+*.jks
+
+# Downloaded build tools
+tools/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+
+*.jpg

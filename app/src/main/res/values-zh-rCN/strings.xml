@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">应用语言切换</string>
+    <string name="header_title">Android 13+ 语言管理器</string>
+    <string name="current_language_label">当前应用语言: %1$s</string>
+    <string name="system_default">系统默认</string>
+    <string name="section_this_app">1. 更改本应用语言 (LocaleManager API)</string>
+    <string name="section_other_apps">2. 更改其他应用语言 (System Settings API)</string>
+    <string name="other_apps_hint">点击下方应用以打开 Android 13+ 单应用语言设置:</string>
+    <string name="search_hint">按应用名称或包名搜索…</string>
+    <string name="open_settings_error">无法打开该应用的语言设置。</string>
+    <string name="language_updated">语言已切换为 %1$s</string>
+</resources>

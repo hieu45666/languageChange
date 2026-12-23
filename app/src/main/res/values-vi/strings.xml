@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Đổi Ngôn Ngữ Ứng Dụng</string>
+    <string name="header_title">Quản lý Ngôn ngữ Android 13+</string>
+    <string name="current_language_label">Ngôn ngữ hiện tại của app: %1$s</string>
+    <string name="system_default">Mặc định hệ thống</string>
+    <string name="section_this_app">1. Đổi ngôn ngữ ứng dụng này (LocaleManager API)</string>
+    <string name="section_other_apps">2. Đổi ngôn ngữ ứng dụng khác (System Settings API)</string>
+    <string name="other_apps_hint">Chạm vào một ứng dụng bên dưới để mở Cài đặt Ngôn ngữ riêng trên Android 13+:</string>
+    <string name="search_hint">Tìm theo tên ứng dụng hoặc package…</string>
+    <string name="open_settings_error">Không thể mở cài đặt ngôn ngữ cho ứng dụng này.</string>
+    <string name="language_updated">Đã đổi ngôn ngữ sang %1$s</string>
+</resources>

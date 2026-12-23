@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">앱 언어 변경</string>
+    <string name="header_title">Android 13+ 언어 관리자</string>
+    <string name="current_language_label">현재 앱 언어: %1$s</string>
+    <string name="system_default">시스템 기본값</string>
+    <string name="section_this_app">1. 이 앱의 언어 변경 (LocaleManager API)</string>
+    <string name="section_other_apps">2. 다른 앱의 언어 변경 (System Settings API)</string>
+    <string name="other_apps_hint">아래 앱을 눌러 Android 13+ 앱별 언어 설정을 엽니다:</string>
+    <string name="search_hint">앱 이름 또는 패키지로 검색…</string>
+    <string name="open_settings_error">이 앱의 언어 설정을 열 수 없습니다.</string>
+    <string name="language_updated">언어가 %1$s(으)로 변경되었습니다</string>
+</resources>
